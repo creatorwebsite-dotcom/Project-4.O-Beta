@@ -1,15 +1,24 @@
 {
-  "updated_at": "2026-12-09 07:07:13 IST",
+  "updated_at": "2026-12-09 18:22:29 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 593,
-    "results": 242,
-    "admit_cards": 326,
-    "answer_keys": 112,
+    "latest_jobs": 591,
+    "results": 246,
+    "admit_cards": 327,
+    "answer_keys": 115,
     "syllabus": 188,
-    "admissions": 331
+    "admissions": 335
   },
   "trending_top_6": [
+    {
+      "id": "e4ffa7c123ad",
+      "title": "Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in",
+      "details": "Official notification for Maharashtra Police recruitment 2026: Process underway for 14,360 posts, CM Devendra Fadnavis informs Asse. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 125,
+      "active": true
+    },
     {
       "id": "733c65bd133e",
       "title": "SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification",
@@ -47,21 +56,12 @@
       "active": true
     },
     {
-      "id": "f62232a5a7fa",
-      "title": "Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Gujarat Police Recruitment Expanded to 12,993 Posts; 12,752 Lokrakshak and 241 PSI Vacancies Announced. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "4bf2d371e358",
-      "title": "Gujarat Police announces direct recruitment for 12,993 posts: 12,752 vacancies in Lok Rakshak cadre and 241...",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Gujarat Police announces direct recruitment for 12,993 posts: 12,752 vacancies in Lok Rakshak cadre and 241.... Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
+      "id": "147d749482cf",
+      "title": "RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details",
+      "sub": "Syllabus",
+      "url": "https://indianrailways.gov.in",
+      "details": "Official notification for RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 123,
       "active": true
     }
   ],
