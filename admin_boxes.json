@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-10 11:36:50 IST",
+  "updated_at": "2026-12-10 21:00:44 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 591,
-    "results": 253,
-    "admit_cards": 339,
-    "answer_keys": 123,
-    "syllabus": 189,
-    "admissions": 332
+    "latest_jobs": 576,
+    "results": 256,
+    "admit_cards": 343,
+    "answer_keys": 130,
+    "syllabus": 179,
+    "admissions": 311
   },
   "trending_top_6": [
     {
@@ -47,20 +47,20 @@
       "active": true
     },
     {
-      "id": "f79bf1cb4cc6",
-      "title": "Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi",
-      "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in",
-      "details": "Official notification for Odisha has 88,905 vacancies across depts, 26,101 in police force: CM Majhi. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
       "id": "147d749482cf",
       "title": "RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details",
       "sub": "Syllabus",
       "url": "https://indianrailways.gov.in",
       "details": "Official notification for RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 123,
+      "active": true
+    },
+    {
+      "id": "fa0c35ccbbaf",
+      "title": "UPPSC Pre 2026 Admit Card",
+      "sub": "Date Extended",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
+      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 27 November 2026 | 03:00 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
       "rushScore": 123,
       "active": true
     }
