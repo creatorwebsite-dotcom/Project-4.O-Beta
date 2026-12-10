@@ -1,8 +1,14 @@
 {
-  "updatedAt": "10 Dec 2026, 10:25 PM IST",
-  "currentDateIso": "2026-12-10",
-  "currentDateDisplay": "10 Dec 2026",
+  "updatedAt": "11 Dec 2026, 01:12 AM IST",
+  "currentDateIso": "2026-12-11",
+  "currentDateDisplay": "11 Dec 2026",
   "availableDates": [
+    {
+      "dateIso": "2026-12-11",
+      "dateDisplay": "11 Dec 2026",
+      "updatedAt": "11 Dec 2026, 01:02 AM IST",
+      "articleCount": 0
+    },
     {
       "dateIso": "2026-12-10",
       "dateDisplay": "10 Dec 2026",
@@ -14,19 +20,19 @@
       "dateDisplay": "09 Dec 2026",
       "updatedAt": "09 Dec 2026, 02:05 AM IST",
       "articleCount": 0
-    },
-    {
-      "dateIso": "2026-12-08",
-      "dateDisplay": "08 Dec 2026",
-      "updatedAt": "08 Dec 2026, 03:28 AM IST",
-      "articleCount": 0
     }
   ],
-  "hookLine1": "Daily Editorial & Broadsheet Exam Digest (10 Dec 2026)",
-  "hookLine2": "100% In-App Full Newspaper Print Edition & 3-Day Archive • Updated: 10 Dec 2026, 10:25 PM IST",
+  "hookLine1": "Daily Editorial & Broadsheet Exam Digest (11 Dec 2026)",
+  "hookLine2": "100% In-App Full Newspaper Print Edition & 3-Day Archive • Updated: 11 Dec 2026, 01:12 AM IST",
   "totalArticles": 0,
   "articles": [],
   "archiveByDate": {
+    "2026-12-11": {
+      "dateIso": "2026-12-11",
+      "dateDisplay": "11 Dec 2026",
+      "updatedAt": "11 Dec 2026, 01:02 AM IST",
+      "articles": []
+    },
     "2026-12-10": {
       "dateIso": "2026-12-10",
       "dateDisplay": "10 Dec 2026",
@@ -37,12 +43,6 @@
       "dateIso": "2026-12-09",
       "dateDisplay": "09 Dec 2026",
       "updatedAt": "09 Dec 2026, 02:05 AM IST",
-      "articles": []
-    },
-    "2026-12-08": {
-      "dateIso": "2026-12-08",
-      "dateDisplay": "08 Dec 2026",
-      "updatedAt": "08 Dec 2026, 03:28 AM IST",
       "articles": []
     }
   },
