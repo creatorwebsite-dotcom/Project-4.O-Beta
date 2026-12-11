@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-11 02:57:49 IST",
+  "updated_at": "2026-12-11 07:20:49 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 576,
+    "latest_jobs": 564,
     "results": 271,
-    "admit_cards": 349,
-    "answer_keys": 129,
-    "syllabus": 173,
+    "admit_cards": 344,
+    "answer_keys": 130,
+    "syllabus": 171,
     "admissions": 312
   },
   "trending_top_6": [
@@ -38,15 +38,6 @@
       "active": true
     },
     {
-      "id": "a427bc919bcf",
-      "title": "UPPSC Pre 2026 Exam City Details",
-      "sub": "Date Extended",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 26 November 2026 | 05:49 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
       "id": "147d749482cf",
       "title": "RRB Group D Notification 2026-27 Soon for 30000 Vacancies, Check Eligibility & Details",
       "sub": "Syllabus",
@@ -62,6 +53,15 @@
       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 27 November 2026 | 03:00 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
       "rushScore": 123,
+      "active": true
+    },
+    {
+      "id": "f8b36dafa326",
+      "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
+      "sub": "Date Extended",
+      "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
+      "details": "Name Of Post : IBPS Rural Regional Bank (Gramin Bank) RRB 15th Recruitment 2026 : Office Assistant, Officer Scale I, II, III Pre Admit Card (Scale I) for 13706 Post Post Date / Update : 28 November 2026 | 08:12 PM Short Information IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
+      "rushScore": 120,
       "active": true
     }
   ],
