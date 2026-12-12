@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 04:01:16 IST",
+  "updated_at": "2026-12-12 07:18:58 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 542,
+    "latest_jobs": 525,
     "results": 273,
-    "admit_cards": 343,
+    "admit_cards": 335,
     "answer_keys": 135,
-    "syllabus": 173,
-    "admissions": 295
+    "syllabus": 175,
+    "admissions": 296
   },
   "trending_top_6": [
     {
@@ -47,21 +47,21 @@
       "active": true
     },
     {
-      "id": "fa0c35ccbbaf",
-      "title": "UPPSC Pre 2026 Admit Card",
-      "sub": "Date Extended",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
-      "details": "Name Of Post : UPPSC Combined State / Upper Subordinate Services (PCS) (GEN./SPL.) Examination 2026 Pre Exam City / Admit Card for 500 Post Post Date / Update : 27 November 2026 | 03:00 PM Short Information Uttar Pradesh Public Service Commission UPPSC has released the Combined State Upper Subordinate Services Examination 2026 Notification. Those candidates who are Enrolled in this UPPSC Pre Recruitment 2026 Exam can Download Admit Card. Read the notification for UPPSC Prelim 2026 Exam, eligibility, Subject Details information, Document Required, age limit, How to Apply and all other information.",
-      "rushScore": 123,
-      "active": true
-    },
-    {
       "id": "f8b36dafa326",
       "title": "IBPS RRB 15th Officer Assistant Pre Admit Card 2026",
       "sub": "Date Extended",
       "url": "https://ibpsreg.ibps.in/rrboaxvaug26/",
       "details": "Name Of Post : IBPS Rural Regional Bank (Gramin Bank) RRB 15th Recruitment 2026 : Office Assistant, Officer Scale I, II, III Pre Admit Card (Scale I) for 13706 Post Post Date / Update : 28 November 2026 | 08:12 PM Short Information IBPS Rural Regional Bank (RRB) XV Recruitment 2026. Those candidates who are interested in this IBPS RRB 15th Office Assistant, Officer Scale I, Officer Scale II and Officer Scale III Examination can Download Admit Card. Read the notification for recruitment eligibility, post information, selection procedure, age limit, pay scale and all other information.",
       "rushScore": 120,
+      "active": true
+    },
+    {
+      "id": "8c29c354b4fd",
+      "title": "UP Police Constable Form (2954 Posts)",
+      "sub": "Latest Jobs",
+      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "details": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) , has released a Notification on its official website for the recruitment of UP Police Constable Posts. This recruitment is for 2954 posts . UP Police Application Form will start on 11 December 2026 & the candidates can apply until 10 January 2027 . The Minimum age required is 18 Years & The Maximum Age Is 22 – 25 Years as on 01 July 2026. Candidates must check the complete details for UP Police Constable Recruitment 2026 which has given below. ( Advt. No. PRPB-B 18/2026 )",
+      "rushScore": 118,
       "active": true
     }
   ],
