@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 13:30:52 IST",
+  "updated_at": "2026-12-12 21:14:03 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 524,
-    "results": 275,
-    "admit_cards": 348,
-    "answer_keys": 141,
-    "syllabus": 180,
-    "admissions": 304
+    "latest_jobs": 503,
+    "results": 264,
+    "admit_cards": 339,
+    "answer_keys": 145,
+    "syllabus": 178,
+    "admissions": 281
   },
   "trending_top_6": [
     {
@@ -25,15 +25,6 @@
       "sub": "Syllabus",
       "url": "https://ssc.gov.in",
       "details": "Official notification for SSC MTS Havaldar New Vacancy 2026-27 | Apply Date, 10000 Post, Age, Height, Qualification. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
-      "rushScore": 125,
-      "active": true
-    },
-    {
-      "id": "dd7016496440",
-      "title": "MPSC Group C Recruitment 2026: Application Window Closes Today For 16,717 Posts, Exam On January 24, Check Direct Here",
-      "sub": "Result",
-      "url": "https://mpsc.gov.in",
-      "details": "Official notification for MPSC Group C Recruitment 2026: Application Window Closes Today For 16,717 Posts, Exam On January 24, Check Direct Here. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
       "rushScore": 125,
       "active": true
     },
@@ -62,6 +53,15 @@
       "url": "https://uppbpb.gov.in",
       "details": "Official notification for West Bengal CM announces police recruitment for 28,000 posts by 2027. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
       "rushScore": 119,
+      "active": true
+    },
+    {
+      "id": "63a73d1cf40a",
+      "title": "UPESSC PGT admit card 2026 released for 2,607 posts, check details here",
+      "sub": "Admit Card",
+      "url": "https://ssc.gov.in",
+      "details": "Official notification for UPESSC PGT admit card 2026 released for 2,607 posts, check details here. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 118,
       "active": true
     }
   ],
