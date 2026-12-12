@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-12 12:11:45 IST",
+  "updated_at": "2026-12-12 13:30:52 IST",
   "window_days": 15,
   "category_counts": {
-    "latest_jobs": 526,
+    "latest_jobs": 524,
     "results": 275,
-    "admit_cards": 340,
-    "answer_keys": 138,
-    "syllabus": 176,
-    "admissions": 297
+    "admit_cards": 348,
+    "answer_keys": 141,
+    "syllabus": 180,
+    "admissions": 304
   },
   "trending_top_6": [
     {
@@ -56,12 +56,12 @@
       "active": true
     },
     {
-      "id": "8c29c354b4fd",
-      "title": "UP Police Constable Form (2954 Posts)",
+      "id": "11f1dbf555a6",
+      "title": "West Bengal CM announces police recruitment for 28,000 posts by 2027",
       "sub": "Latest Jobs",
-      "url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
-      "details": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) , has released a Notification on its official website for the recruitment of UP Police Constable Posts. This recruitment is for 2954 posts . UP Police Application Form will start on 11 December 2026 & the candidates can apply until 10 January 2027 . The Minimum age required is 18 Years & The Maximum Age Is 22 – 25 Years as on 01 July 2026. Candidates must check the complete details for UP Police Constable Recruitment 2026 which has given below. ( Advt. No. PRPB-B 18/2026 )",
-      "rushScore": 118,
+      "url": "https://uppbpb.gov.in",
+      "details": "Official notification for West Bengal CM announces police recruitment for 28,000 posts by 2027. Check important dates, eligibility criteria, vacancy breakdown, and direct official links below.",
+      "rushScore": 119,
       "active": true
     }
   ],
